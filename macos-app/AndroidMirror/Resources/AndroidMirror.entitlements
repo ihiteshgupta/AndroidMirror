@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Outgoing TCP connections to the Android device -->
+    <key>com.apple.security.network.client</key>
+    <true/>
+    <!-- Incoming connections (for future reverse-connect mode) -->
+    <key>com.apple.security.network.server</key>
+    <true/>
+    <!-- Bonjour (mDNS) browsing -->
+    <key>com.apple.security.network.client</key>
+    <true/>
+</dict>
+</plist>

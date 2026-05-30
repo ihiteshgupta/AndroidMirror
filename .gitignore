@@ -1,0 +1,32 @@
+# --- Build outputs ---
+build/
+**/build/
+.gradle/
+DerivedData/
+.build/
+*.class
+
+# --- macOS app bundle (compiled output) ---
+*.app/
+
+# --- IDE / editor ---
+*.iml
+.idea/
+xcuserdata/
+*.xcuserstate
+
+# --- Machine-local / secrets ---
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+google-services.json
+.env
+.env.*
+
+# --- Tooling ---
+.claude/
+
+# --- OS ---
+.DS_Store

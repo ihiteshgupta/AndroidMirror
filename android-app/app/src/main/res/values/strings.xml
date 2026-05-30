@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Mirror</string>
+    <string name="accessibility_service_description">Allows Android Mirror to inject touch and gesture input received from a connected Mac.</string>
+</resources>
